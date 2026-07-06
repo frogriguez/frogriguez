@@ -28,15 +28,15 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 > Stats are broken down by organization below the summary table.
 
 <!-- STATS_START -->
-*Last updated: 2026-06-29 · Rolling 12-month window*
+*Last updated: 2026-07-06 · Rolling 12-month window*
 
 | | Public repos | Private org repos |
 |---|---|---|
 | **Repos / repos touched** | 49 | 31 |
-| **Commits** | — | 709 |
-| **Lines added** | — | 6,785,850 |
-| **Lines deleted** | — | 610,742 |
-| **Net lines** | — | 6,175,108 |
+| **Commits** | — | 698 |
+| **Lines added** | — | 6,766,264 |
+| **Lines deleted** | — | 606,148 |
+| **Net lines** | — | 6,160,116 |
 | **Top language** | Python | Python |
 <!-- STATS_END -->
 
@@ -45,8 +45,8 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 <!-- LANG_CHART_START -->
 | Language | Share | |
 |---|---|---|
-| Python | 60.6% | `██████████████████░░░░░░░░░░░░` |
-| Nextflow | 34.0% | `██████████░░░░░░░░░░░░░░░░░░░░` |
+| Python | 60.8% | `██████████████████░░░░░░░░░░░░` |
+| Nextflow | 33.8% | `██████████░░░░░░░░░░░░░░░░░░░░` |
 | R | 2.2% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | TypeScript | 1.6% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | JavaScript | 0.9% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
@@ -59,11 +59,11 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 <!-- ORG_BREAKDOWN_START -->
 | Organization | Repos touched | Commits | Lines added | Lines deleted | Net lines |
 |---|---|---|---|---|---|
-| **ALL** | 31 | 709 | 6,785,850 | 610,742 | 6,175,108 |
-| Setia-Verma-Lab | 1 | 4 | 106,760 | 115 | 106,645 |
-| Verma-Lab | 5 | 76 | 1,387,190 | 40,769 | 1,346,421 |
+| **ALL** | 31 | 698 | 6,766,264 | 606,148 | 6,160,116 |
+| Setia-Verma-Lab | 1 | 2 | 101,795 | 40 | 101,755 |
+| Verma-Lab | 5 | 75 | 1,379,149 | 36,348 | 1,342,801 |
 | drivas-lab | 5 | 70 | 1,047,179 | 426,175 | 621,004 |
-| PMBB-Informatics-and-Genomics | 20 | 559 | 4,244,721 | 143,683 | 4,101,038 |
+| PMBB-Informatics-and-Genomics | 20 | 551 | 4,238,141 | 143,585 | 4,094,556 |
 <!-- ORG_BREAKDOWN_END -->
 
 ---
@@ -77,7 +77,7 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 
 ### [frogriguez](https://github.com/frogriguez/frogriguez)
 repo for my github profile
-**Python** &nbsp;·&nbsp; ★ 1 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-06-22
+**Python** &nbsp;·&nbsp; ★ 1 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-06-29
 
 ---
 
@@ -96,13 +96,13 @@ testing for dnanexus nextflow pipelines
 
 ### [pmbb-nf-toolkit-saige-family](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-saige-family)
 saige family toolkit for nextflow pipelines
-**Python** &nbsp;·&nbsp; ★ 4 &nbsp;·&nbsp; ⑂ 4 &nbsp;·&nbsp; last push 2026-06-26
+**Python** &nbsp;·&nbsp; ★ 4 &nbsp;·&nbsp; ⑂ 4 &nbsp;·&nbsp; last push 2026-06-29
 
 ---
 
 ### [pmbb-nf-toolkit-phenotyping](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-phenotyping)
 phenotyping pipeline
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-06-22
+**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-06-29
 
 ---
 
@@ -298,7 +298,7 @@ Penn Med LPC Scientific Brain Trust Workshop Materials
 
 ### [pmacs-utils](https://github.com/drivas-lab/pmacs-utils)
 *No description.*
-**Rust** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 1 &nbsp;·&nbsp; last push 2026-06-06
+**Rust** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 1 &nbsp;·&nbsp; last push 2026-07-03
 
 ---
 

@@ -32,15 +32,15 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 > Stats are broken down by organization below the summary table.
 
 <!-- STATS_START -->
-*Last updated: 2026-07-06 · Rolling 12-month window*
+*Last updated: 2026-12-10 · Rolling 12-month window*
 
 | | Public repos | Private org repos |
 |---|---|---|
-| **Repos / repos touched** | 49 | 31 |
-| **Commits** | — | 698 |
+| **Repos / repos touched** | 66 | 50 |
+| **Commits** | 166 | 1,194 |
 | **Top language** | Python | Python |
 
-🧮 **Fun stat:** 6,766,264 lines added and 606,148 deleted across private org repos this year.
+🧮 **Fun stat:** 5,421,770 lines added and 4,547,797 deleted across private org repos this year.
 <!-- STATS_END -->
 
 ### Language breakdown (private orgs, by bytes)
@@ -48,11 +48,11 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 <!-- LANG_CHART_START -->
 | Language | Share | |
 |---|---|---|
-| Python | 60.8% | `██████████████████░░░░░░░░░░░░` |
-| Nextflow | 33.8% | `██████████░░░░░░░░░░░░░░░░░░░░` |
-| R | 2.2% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| TypeScript | 1.6% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| Other | 1.7% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| Python | 67.9% | `████████████████████░░░░░░░░░░` |
+| Nextflow | 27.6% | `████████░░░░░░░░░░░░░░░░░░░░░░` |
+| R | 1.6% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| TypeScript | 1.1% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| Other | 1.8% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 <!-- LANG_CHART_END -->
 
 ### Breakdown by organization *(rolling 12 months)*
@@ -60,11 +60,11 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 <!-- ORG_BREAKDOWN_START -->
 | Organization | Repos touched | Commits |
 |---|---|---|
-| **ALL** | 31 | 698 |
-| Setia-Verma-Lab | 1 | 2 |
-| Verma-Lab | 5 | 75 |
-| drivas-lab | 5 | 70 |
-| PMBB-Informatics-and-Genomics | 20 | 551 |
+| **ALL** | 50 | 1,194 |
+| Setia-Verma-Lab | 0 | 0 |
+| Verma-Lab | 8 | 176 |
+| drivas-lab | 7 | 158 |
+| PMBB-Informatics-and-Genomics | 35 | 860 |
 <!-- ORG_BREAKDOWN_END -->
 
 ---
@@ -75,6 +75,12 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 
 <!-- PUBLIC_REPOS_START -->
 #### Personal
+
+### [frogriguez.github.io](https://github.com/frogriguez/frogriguez.github.io)
+Github Website
+**HTML** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-07-22
+
+---
 
 ### [pmbb-predixcan](https://github.com/frogriguez/pmbb-predixcan)
 Run PrediXcan on PMBB V3
@@ -89,90 +95,100 @@ testing for dnanexus nextflow pipelines
 
 #### PMBB-Informatics-and-Genomics
 
-### [pmbb-nf-toolkit-saige-family](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-saige-family)
-saige family toolkit for nextflow pipelines
-**Python** &nbsp;·&nbsp; ★ 4 &nbsp;·&nbsp; ⑂ 4 &nbsp;·&nbsp; last push 2026-06-29
+### [pmbb-geno-pheno-toolkit](https://github.com/PMBB-Informatics-and-Genomics/pmbb-geno-pheno-toolkit)
+This repository serves as a landing page of our repositories for each of the modules we have developed within the PMBB-Informatics working group. Contents include:  Links to repos, Example config files, and Set-up instructions
+**Python** &nbsp;·&nbsp; ★ 9 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-10
 
 ---
 
-### [pmbb-nf-toolkit-phenotyping](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-phenotyping)
-phenotyping pipeline
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-06-29
+### [pmbb-nf-toolkit-plink2-clump](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink2-clump)
+PMBB nf-toolkit: plink-clump
+`pmbb-nf-toolkit`
+**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-10
 
 ---
 
-### [PMBB_Rare_Variant_Extraction](https://github.com/PMBB-Informatics-and-Genomics/PMBB_Rare_Variant_Extraction)
-*No description.*
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-06-04
+### [pmbb-nf-toolkit-gwama-meta-analysis](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-gwama-meta-analysis)
+PMBB nf-toolkit: gwama-meta-analysis
+`pmbb-nf-toolkit`
+**Nextflow** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-10
 
 ---
 
-### [NEAT-Plots](https://github.com/PMBB-Informatics-and-Genomics/NEAT-Plots)
-Association Test Manhattan Plotting Package
-**HTML** &nbsp;·&nbsp; ★ 2 &nbsp;·&nbsp; ⑂ 1 &nbsp;·&nbsp; last push 2026-05-29
+### [pmbb-nf-toolkit-prs-csx](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-prs-csx)
+PMBB nf-toolkit: prs-csx
+`pmbb-nf-toolkit`
+**Nextflow** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-10
 
-[+ 9 more in PMBB-Informatics-and-Genomics →](https://github.com/orgs/PMBB-Informatics-and-Genomics/repositories)
+[+ 11 more in PMBB-Informatics-and-Genomics →](https://github.com/orgs/PMBB-Informatics-and-Genomics/repositories)
 
 
 #### Setia-Verma-Lab
 
-### [nature_cardiovascular_research_cmvd_gwas](https://github.com/Setia-Verma-Lab/nature_cardiovascular_research_cmvd_gwas)
-*No description.*
-**Jupyter Notebook** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-04-14
-
----
-
-### [POAG_EXWAS_META_SUPP](https://github.com/Setia-Verma-Lab/POAG_EXWAS_META_SUPP)
-*No description.*
-**Unknown** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-03-03
+### [longitudinal_pregnancy_modeling](https://github.com/Setia-Verma-Lab/longitudinal_pregnancy_modeling)
+Source code for the manuscript: Prototype Learning from Electronic Health Records for Interpretable Classification of Pregnancy Outcomes.
+**Jupyter Notebook** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-11-13
 
 ---
 
 ### [guare_et_al_endometriosis_gwas_2025](https://github.com/Setia-Verma-Lab/guare_et_al_endometriosis_gwas_2025)
 *No description.*
-**Jupyter Notebook** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-11-19
+**Jupyter Notebook** &nbsp;·&nbsp; ★ 2 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-07-29
 
 ---
 
-### [Circulation_Genomic_and_Precision-Medicine_Code](https://github.com/Setia-Verma-Lab/Circulation_Genomic_and_Precision-Medicine_Code)
-This repository includes code used to generate data and figures in this publication
-**R** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-11-14
+### [Mediation_PRS](https://github.com/Setia-Verma-Lab/Mediation_PRS)
+*No description.*
+**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-04-22
 
-[+ 6 more in Setia-Verma-Lab →](https://github.com/orgs/Setia-Verma-Lab/repositories)
+---
+
+### [nature_cardiovascular_research_cmvd_gwas](https://github.com/Setia-Verma-Lab/nature_cardiovascular_research_cmvd_gwas)
+*No description.*
+**Jupyter Notebook** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-04-14
+
+[+ 8 more in Setia-Verma-Lab →](https://github.com/orgs/Setia-Verma-Lab/repositories)
 
 
 #### Verma-Lab
 
-### [hcc-rare-variant-analysis](https://github.com/Verma-Lab/hcc-rare-variant-analysis)
-This project aims to investigate genetic associations with hepatocellular carcinoma (HCC) using whole-exome sequencing (WES) and whole-genome sequencing (WGS) data from multiple biobanks. 
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-06-19
-
----
-
-### [claude-test](https://github.com/Verma-Lab/claude-test)
-*No description.*
-**Jupyter Notebook** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-03-11
+### [omop-standardizer](https://github.com/Verma-Lab/omop-standardizer)
+Standardizer for OMOP measurement and observation tables.
+**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-03
 
 ---
 
 ### [hepatic-fat-gwas](https://github.com/Verma-Lab/hepatic-fat-gwas)
 Investigating sex-specific genetic effects on hepatic fat accumulation and liver health across menopausal status using CT-derived imaging phenotypes from Penn Medicine Biobank
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-03-03
+**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-03
 
 ---
 
-### [platlas-frontend](https://github.com/Verma-Lab/platlas-frontend)
-Platlas Frontend Repo
-**JavaScript** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-06-16
+### [meds-tokenizer](https://github.com/Verma-Lab/meds-tokenizer)
+A custom tokenizer library for MEDS data
+**Unknown** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-02
 
-[+ 4 more in Verma-Lab →](https://github.com/orgs/Verma-Lab/repositories)
+---
+
+### [meds-biobank](https://github.com/Verma-Lab/meds-biobank)
+UNOFFICIAL lightweight python re-implementation of several parts of the MEDS software ecosystem.
+**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-10-27
+
+[+ 8 more in Verma-Lab →](https://github.com/orgs/Verma-Lab/repositories)
 
 
 #### drivas-lab
 
+### [medgenoutcomes-2025](https://github.com/drivas-lab/medgenoutcomes-2025)
+Interactive figures, statistics and code for the Penn adult genetics clinic outcomes study
+`adult-genetics` `clinical-genetics` `genomic-medicine`
+**HTML** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-10-05
+
+---
+
 ### [pmacs-utils](https://github.com/drivas-lab/pmacs-utils)
 *No description.*
-**Rust** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 1 &nbsp;·&nbsp; last push 2026-07-03
+**Rust** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-07-13
 
 ---
 

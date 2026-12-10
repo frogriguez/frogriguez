@@ -8,16 +8,20 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 
 ## Skills & stack
 
+<!-- STACK_START -->
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![Snakemake](https://img.shields.io/badge/Snakemake-3F7F93?style=flat&logo=python&logoColor=white)
 ![Nextflow](https://img.shields.io/badge/Nextflow-1DA462?style=flat&logo=nextflow&logoColor=white)
+![Snakemake](https://img.shields.io/badge/Snakemake-3F7F93?style=flat&logo=python&logoColor=white)
 ![WDL](https://img.shields.io/badge/WDL-5C3EE8?style=flat)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Singularity](https://img.shields.io/badge/Singularity-1D3557?style=flat)
 ![GATK](https://img.shields.io/badge/GATK-A8322D?style=flat)
 ![bcftools](https://img.shields.io/badge/bcftools-6C757D?style=flat)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+<!-- STACK_END -->
 
 ---
 
@@ -34,10 +38,9 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 |---|---|---|
 | **Repos / repos touched** | 49 | 31 |
 | **Commits** | — | 698 |
-| **Lines added** | — | 6,766,264 |
-| **Lines deleted** | — | 606,148 |
-| **Net lines** | — | 6,160,116 |
 | **Top language** | Python | Python |
+
+🧮 **Fun stat:** 6,766,264 lines added and 606,148 deleted across private org repos this year.
 <!-- STATS_END -->
 
 ### Language breakdown (private orgs, by bytes)
@@ -49,37 +52,29 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 | Nextflow | 33.8% | `██████████░░░░░░░░░░░░░░░░░░░░` |
 | R | 2.2% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | TypeScript | 1.6% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| JavaScript | 0.9% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| Dockerfile | 0.7% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
-| Awk | 0.0% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
+| Other | 1.7% | `█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 <!-- LANG_CHART_END -->
 
 ### Breakdown by organization *(rolling 12 months)*
 
 <!-- ORG_BREAKDOWN_START -->
-| Organization | Repos touched | Commits | Lines added | Lines deleted | Net lines |
-|---|---|---|---|---|---|
-| **ALL** | 31 | 698 | 6,766,264 | 606,148 | 6,160,116 |
-| Setia-Verma-Lab | 1 | 2 | 101,795 | 40 | 101,755 |
-| Verma-Lab | 5 | 75 | 1,379,149 | 36,348 | 1,342,801 |
-| drivas-lab | 5 | 70 | 1,047,179 | 426,175 | 621,004 |
-| PMBB-Informatics-and-Genomics | 20 | 551 | 4,238,141 | 143,585 | 4,094,556 |
+| Organization | Repos touched | Commits |
+|---|---|---|
+| **ALL** | 31 | 698 |
+| Setia-Verma-Lab | 1 | 2 |
+| Verma-Lab | 5 | 75 |
+| drivas-lab | 5 | 70 |
+| PMBB-Informatics-and-Genomics | 20 | 551 |
 <!-- ORG_BREAKDOWN_END -->
 
 ---
 
 ## Public repositories
 
-> Showing non-archived repositories with activity in the last 3 years, grouped by owner.
+> The 4 most recently active repositories per owner (non-archived, pushed in the last 3 years). Follow the links for the rest.
 
 <!-- PUBLIC_REPOS_START -->
 #### Personal
-
-### [frogriguez](https://github.com/frogriguez/frogriguez)
-repo for my github profile
-**Python** &nbsp;·&nbsp; ★ 1 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-06-29
-
----
 
 ### [pmbb-predixcan](https://github.com/frogriguez/pmbb-predixcan)
 Run PrediXcan on PMBB V3
@@ -116,65 +111,7 @@ phenotyping pipeline
 Association Test Manhattan Plotting Package
 **HTML** &nbsp;·&nbsp; ★ 2 &nbsp;·&nbsp; ⑂ 1 &nbsp;·&nbsp; last push 2026-05-29
 
----
-
-### [pmbb-geno-pheno-toolkit](https://github.com/PMBB-Informatics-and-Genomics/pmbb-geno-pheno-toolkit)
-This repository serves as a landing page of our repositories for each of the modules we have developed within the PMBB-Informatics working group. Contents include:  Links to repos, Example config files, and Set-up instructions
-**Nextflow** &nbsp;·&nbsp; ★ 8 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-05-19
-
----
-
-### [pmbb-nf-toolkit-plink-2.0-gwas](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink-2.0-gwas)
-*No description.*
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-03-24
-
----
-
-### [pmbb-nf-toolkit-plink2-score](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink2-score)
-*No description.*
-**Nextflow** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-01-21
-
----
-
-### [pmbb-nf-toolkit-prs-csx](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-prs-csx)
-*No description.*
-**Nextflow** &nbsp;·&nbsp; ★ 1 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-01-21
-
----
-
-### [pmbb-nf-toolkit-gwama-meta-analysis](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-gwama-meta-analysis)
-*No description.*
-**Nextflow** &nbsp;·&nbsp; ★ 1 &nbsp;·&nbsp; ⑂ 1 &nbsp;·&nbsp; last push 2026-01-21
-
----
-
-### [pmbb-nf-toolkit-plink-clump](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-plink-clump)
-Plink Clump
-**Nextflow** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-12-17
-
----
-
-### [pmbb-nf-toolkit-exwas-meta-analysis](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-exwas-meta-analysis)
-repository for exwas meta analysis
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-12-17
-
----
-
-### [pmbb-nf-toolkit-vep](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-vep)
-Run VEP using Nextflow
-**Unknown** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-08-21
-
----
-
-### [psb2025-workshop](https://github.com/PMBB-Informatics-and-Genomics/psb2025-workshop)
-Workshop Materials for our PSB 2025 Workshop: Command Line to PipeLine
-**Jupyter Notebook** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-01-05
-
----
-
-### [.github](https://github.com/PMBB-Informatics-and-Genomics/.github)
-*No description.*
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2024-07-19
+[+ 9 more in PMBB-Informatics-and-Genomics →](https://github.com/orgs/PMBB-Informatics-and-Genomics/repositories)
 
 
 #### Setia-Verma-Lab
@@ -201,42 +138,7 @@ Workshop Materials for our PSB 2025 Workshop: Command Line to PipeLine
 This repository includes code used to generate data and figures in this publication
 **R** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-11-14
 
----
-
-### [multi_omics_kg](https://github.com/Setia-Verma-Lab/multi_omics_kg)
-Source code accompanying the PSB Submission titled "DRIVE-KG: Enhancing variant-phenotype association discovery in understudied complex diseases using heterogeneous knowledge graphs"
-**Jupyter Notebook** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-10-01
-
----
-
-### [endometriosis_subtyping](https://github.com/Setia-Verma-Lab/endometriosis_subtyping)
-Code accompanying the manuscript: "Enhancing genetic association power in endometriosis through unsupervised clustering of clinical subtypes identified from electronic health records".
-`biobanks` `genetic-association-study` `genomics` `precision-medicine` `unsupervised-clustering`
-**Jupyter Notebook** &nbsp;·&nbsp; ★ 1 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-09-05
-
----
-
-### [POAG_PSB_paper_supplementary_tables](https://github.com/Setia-Verma-Lab/POAG_PSB_paper_supplementary_tables)
-*No description.*
-**Unknown** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-08-01
-
----
-
-### [Mediator_PRS_Calc](https://github.com/Setia-Verma-Lab/Mediator_PRS_Calc)
-*No description.*
-**Unknown** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-06-02
-
----
-
-### [Periodontitis_Progression_Prediction](https://github.com/Setia-Verma-Lab/Periodontitis_Progression_Prediction)
-*No description.*
-**Unknown** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-04-15
-
----
-
-### [Endo_RuleBased_Phenotyping](https://github.com/Setia-Verma-Lab/Endo_RuleBased_Phenotyping)
-Source code for Endo_RuleBased_Phenotyping
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2024-12-11
+[+ 6 more in Setia-Verma-Lab →](https://github.com/orgs/Setia-Verma-Lab/repositories)
 
 
 #### Verma-Lab
@@ -259,39 +161,11 @@ Investigating sex-specific genetic effects on hepatic fat accumulation and liver
 
 ---
 
-### [.github](https://github.com/Verma-Lab/.github)
-*No description.*
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-08-29
-
----
-
 ### [platlas-frontend](https://github.com/Verma-Lab/platlas-frontend)
 Platlas Frontend Repo
 **JavaScript** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-06-16
 
----
-
-### [platlas](https://github.com/Verma-Lab/platlas)
-*No description.*
-**JavaScript** &nbsp;·&nbsp; ★ 2 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-05-30
-
----
-
-### [platlas-backend](https://github.com/Verma-Lab/platlas-backend)
-platlas backend repo
-**JavaScript** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-05-08
-
----
-
-### [scientific-brain-trust-workshop](https://github.com/Verma-Lab/scientific-brain-trust-workshop)
-Penn Med LPC Scientific Brain Trust Workshop Materials
-**Shell** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-03-19
-
----
-
-### [platlas-backend-processing](https://github.com/Verma-Lab/platlas-backend-processing)
-*No description.*
-**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-02-14
+[+ 4 more in Verma-Lab →](https://github.com/orgs/Verma-Lab/repositories)
 
 
 #### drivas-lab
@@ -311,12 +185,6 @@ Public release-metadata manifest (latest.yaml) for the CiliaML annotator update 
 ### [CiliaTGD](https://github.com/drivas-lab/CiliaTGD)
 CiliaTGD is an R package wrapper for CiliaQ that automates high-throughput image segmentation, interactive editing, and downstream analysis of cilia using FIJI’s CiliaQ suite. 
 **R** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-12-16
-
----
-
-### [.github](https://github.com/drivas-lab/.github)
-*No description.*
-**Unknown** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2025-07-09
 
 <!-- PUBLIC_REPOS_END -->
 

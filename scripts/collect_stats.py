@@ -54,18 +54,40 @@ SKIP_LANGS = {
 # Helpers
 # ---------------------------------------------------------------------------
 
+class AuthError(RuntimeError):
+    """Token is missing, expired, revoked, or blocked by an org policy."""
+
+
 def get(url: str, params: dict | None = None) -> dict | list:
-    """GET with simple rate-limit backoff."""
+    """GET with rate-limit backoff. Fails fast on auth/permission errors."""
     for attempt in range(5):
         r = requests.get(url, headers=HEADERS, params=params, timeout=30)
         if r.status_code == 200:
             return r.json()
-        if r.status_code in (403, 429):
-            reset = int(r.headers.get("X-RateLimit-Reset", time.time() + 60))
-            wait  = max(reset - time.time(), 1) + 2
+        if r.status_code == 401:
+            raise AuthError(
+                "401 Unauthorized: GH_STATS_TOKEN is expired or revoked. "
+                "Generate a new token and update the repo secret."
+            )
+        # Only a real rate limit is worth waiting for. Other 403s (SSO not
+        # authorized, org blocks classic PATs, no access) will never succeed,
+        # and sleeping until the reset on each one is what made runs hang for 6h.
+        retry_after = r.headers.get("Retry-After")
+        remaining   = r.headers.get("X-RateLimit-Remaining")
+        if r.status_code == 429 or (r.status_code == 403 and (retry_after or remaining == "0")):
+            if retry_after:
+                wait = int(retry_after) + 1
+            else:
+                reset = int(r.headers.get("X-RateLimit-Reset", time.time() + 60))
+                wait  = max(reset - time.time(), 1) + 2
+            wait = min(wait, 900)
             print(f"  Rate-limited. Sleeping {wait:.0f}s …", file=sys.stderr)
             time.sleep(wait)
             continue
+        if r.status_code == 409:   # empty repository
+            return []
+        msg = r.json().get("message", "") if r.headers.get("content-type", "").startswith("application/json") else ""
+        print(f"  {r.status_code} on {url}: {msg}", file=sys.stderr)
         r.raise_for_status()
     raise RuntimeError(f"Failed GET {url} after 5 attempts")
 
@@ -92,6 +114,8 @@ def lang_bytes_for_repo(repo_full_name: str) -> dict[str, int]:
     """Return {language: bytes} for a repo."""
     try:
         return get(f"{API}/repos/{repo_full_name}/languages")
+    except AuthError:
+        raise
     except Exception:
         return {}
 
@@ -112,6 +136,8 @@ def commit_stats_for_repo(
             stats  = detail.get("stats", {})
             added   += stats.get("additions", 0)
             deleted += stats.get("deletions", 0)
+        except AuthError:
+            raise
         except Exception:
             pass   # best-effort; skip commits we can't read
     return len(commits), added, deleted
@@ -125,6 +151,14 @@ def _repo_to_record(repo: dict, owner: str) -> dict:
     """Convert a GitHub repo object to a stats record."""
     full  = repo["full_name"]
     langs = lang_bytes_for_repo(full)
+    try:
+        my_commits = len(paginate(
+            f"{API}/repos/{full}/commits", {"author": USERNAME, "since": SINCE}
+        ))
+    except AuthError:
+        raise
+    except Exception:
+        my_commits = 0
     primary_lang = max(langs, key=langs.get) if langs else repo.get("language") or "Unknown"
     return {
         "name":         repo["name"],
@@ -139,6 +173,7 @@ def _repo_to_record(repo: dict, owner: str) -> dict:
         "topics":       repo.get("topics", []),
         "archived":     repo.get("archived", False),
         "owner":        owner,
+        "my_commits":   my_commits,
     }
 
 
@@ -152,7 +187,7 @@ def collect_public() -> list[dict]:
         {"type": "public", "sort": "pushed"},
     )
     for repo in personal_repos:
-        if repo.get("fork"):
+        if repo.get("fork") or repo["name"].lower() == USERNAME.lower():
             continue
         results.append(_repo_to_record(repo, "personal"))
     print(f"  {len(results)} personal public repos")
@@ -194,6 +229,7 @@ def collect_private_orgs() -> dict:
     all_deleted  = 0
     all_lang_bytes: dict[str, int] = defaultdict(int)
     all_repos_touched = 0
+    all_topics: dict[str, int] = defaultdict(int)
 
     result: dict[str, dict] = {}
 
@@ -205,6 +241,8 @@ def collect_private_orgs() -> dict:
 
         try:
             repos = paginate(f"{API}/orgs/{org}/repos", {"type": "all"})
+        except AuthError:
+            raise
         except Exception as e:
             print(f"  Could not list repos for {org}: {e}", file=sys.stderr)
             continue
@@ -216,6 +254,8 @@ def collect_private_orgs() -> dict:
                     f"{API}/repos/{full}/commits",
                     {"author": USERNAME, "since": SINCE, "per_page": 1},
                 )
+            except AuthError:
+                raise
             except Exception:
                 continue
             if not sample:
@@ -223,6 +263,8 @@ def collect_private_orgs() -> dict:
 
             org_repos_touched += 1
             print(f"  Found commits in {full}")
+            for t in repo.get("topics", []):
+                all_topics[t] += 1
 
             for lang, nbytes in lang_bytes_for_repo(full).items():
                 if lang not in SKIP_LANGS:
@@ -257,6 +299,7 @@ def collect_private_orgs() -> dict:
         "lines_deleted": all_deleted,
         "net_lines":     all_added - all_deleted,
         "loc_by_lang":   dict(all_lang_ranked),
+        "topics":        dict(sorted(all_topics.items(), key=lambda x: x[1], reverse=True)),
     }
 
     return result
@@ -305,9 +348,19 @@ def main():
     }
 
     out_path = "stats.json"
-    with open(out_path, "w") as f:
-        json.dump(stats, f, indent=2)
-    print(f"\nWrote {out_path}")
+    volatile = ("updated_at", "activity_since")
+    try:
+        with open(out_path) as f:
+            old = json.load(f)
+    except (OSError, ValueError):
+        old = {}
+    strip = lambda d: {k: v for k, v in d.items() if k not in volatile}
+    if strip(old) == strip(stats):
+        print("\nNo counts changed since last run; leaving stats.json untouched.")
+    else:
+        with open(out_path, "w") as f:
+            json.dump(stats, f, indent=2)
+        print(f"\nWrote {out_path}")
 
     # Quick sanity print
     all_summary = private_summary.get("ALL", {})
@@ -317,4 +370,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except AuthError as e:
+        print(f"::error::{e}", file=sys.stderr)
+        sys.exit(1)

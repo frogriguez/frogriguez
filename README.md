@@ -32,15 +32,15 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 > Stats are broken down by organization below the summary table.
 
 <!-- STATS_START -->
-*Last updated: 2026-12-10 · Rolling 12-month window*
+*Last updated: 2026-12-14 · Rolling 12-month window*
 
 | | Public repos | Private org repos |
 |---|---|---|
 | **Repos / repos touched** | 66 | 50 |
-| **Commits** | 166 | 1,194 |
+| **Commits** | 166 | 1,198 |
 | **Top language** | Python | Python |
 
-🧮 **Fun stat:** 5,421,770 lines added and 4,547,797 deleted across private org repos this year.
+🧮 **Fun stat:** 5,422,912 lines added and 4,547,754 deleted across private org repos this year.
 <!-- STATS_END -->
 
 ### Language breakdown (private orgs, by bytes)
@@ -48,7 +48,7 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 <!-- LANG_CHART_START -->
 | Language | Share | |
 |---|---|---|
-| Python | 67.9% | `████████████████████░░░░░░░░░░` |
+| Python | 68.0% | `████████████████████░░░░░░░░░░` |
 | Nextflow | 27.6% | `████████░░░░░░░░░░░░░░░░░░░░░░` |
 | R | 1.6% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
 | TypeScript | 1.1% | `░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░` |
@@ -60,11 +60,11 @@ I build production pipelines for clinical informatics — variant calling, NGS Q
 <!-- ORG_BREAKDOWN_START -->
 | Organization | Repos touched | Commits |
 |---|---|---|
-| **ALL** | 50 | 1,194 |
+| **ALL** | 50 | 1,198 |
 | Setia-Verma-Lab | 0 | 0 |
-| Verma-Lab | 8 | 176 |
+| Verma-Lab | 8 | 177 |
 | drivas-lab | 7 | 158 |
-| PMBB-Informatics-and-Genomics | 35 | 860 |
+| PMBB-Informatics-and-Genomics | 35 | 863 |
 <!-- ORG_BREAKDOWN_END -->
 
 ---
@@ -95,6 +95,12 @@ testing for dnanexus nextflow pipelines
 
 #### PMBB-Informatics-and-Genomics
 
+### [pmbb-nf-toolkit-actions](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-actions)
+Shared GitHub Actions workflows for PMBB nf-toolkit pipelines
+**Python** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-11
+
+---
+
 ### [pmbb-geno-pheno-toolkit](https://github.com/PMBB-Informatics-and-Genomics/pmbb-geno-pheno-toolkit)
 This repository serves as a landing page of our repositories for each of the modules we have developed within the PMBB-Informatics working group. Contents include:  Links to repos, Example config files, and Set-up instructions
 **Python** &nbsp;·&nbsp; ★ 9 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-10
@@ -110,13 +116,6 @@ PMBB nf-toolkit: plink-clump
 
 ### [pmbb-nf-toolkit-gwama-meta-analysis](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-gwama-meta-analysis)
 PMBB nf-toolkit: gwama-meta-analysis
-`pmbb-nf-toolkit`
-**Nextflow** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-10
-
----
-
-### [pmbb-nf-toolkit-prs-csx](https://github.com/PMBB-Informatics-and-Genomics/pmbb-nf-toolkit-prs-csx)
-PMBB nf-toolkit: prs-csx
 `pmbb-nf-toolkit`
 **Nextflow** &nbsp;·&nbsp; ★ 0 &nbsp;·&nbsp; ⑂ 0 &nbsp;·&nbsp; last push 2026-12-10
 
